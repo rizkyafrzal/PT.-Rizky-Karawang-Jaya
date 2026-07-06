@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PT. Nusantara Teknologi Indonesia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+}
+
+/* Navbar */
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:rgba(255,255,255,.95);
+    backdrop-filter:blur(10px);
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#0d6efd;
+}
+
+nav a{
+    text-decoration:none;
+    margin-left:30px;
+    color:#444;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#042351;
+}
+
+/* Hero */
+.hero{
+    height:100vh;
+    background:linear-gradient(135deg,#0d6efd,#00b4d8);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    font-size:20px;
+    margin-bottom:35px;
+}
+
+.hero button{
+    padding:15px 40px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#0d6efd;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.hero button:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+/* Section */
+section{
+    padding:90px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:15px;
+    color:#0d6efd;
+}
+
+.subtitle{
+    text-align:center;
+    max-width:700px;
+    margin:auto;
+    color:#666;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+/* Counter */
+.counter{
+    background:#0d6efd;
+    color:white;
+}
+
+.counter-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:30px;
+    text-align:center;
+}
+
+.counter h2{
+    font-size:55px;
+}
+
+/* Team */
+.team img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    margin-bottom:15px;
+}
+
+/* Contact */
+.contact-box{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.contact-box p{
+    margin:15px 0;
+}
+
+/* Footer */
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+/* Animation */
+.hidden{
+    opacity:0;
+    transform:translateY(50px);
+    transition:1s;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    margin:0 8px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">PT. RIZKY KARAWANG JAYA</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">Tentang</a>
+<a href="#company">Perusahaan</a>
+<a href="#service">Layanan</a>
+<a href="#team">Tim</a>
+<a href="#contact">Kontak</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<h1>PT. RIZKY KARAWANG JAYA</h1>
+
+<p>
+Membangun solusi digital modern melalui Software Development,
+Artificial Intelligence, Cloud Computing, dan Cyber Security.
+</p>
+
+<button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+Pelajari Lebih Lanjut
+</button>
+
+</section>
+
+<section id="about" class="hidden">
+
+<h2 class="title">Tentang Kami</h2>
+
+<p class="subtitle">
+
+PT. Rizky Karawang Jaya merupakan perusahaan teknologi yang
+berfokus pada pengembangan solusi digital, transformasi bisnis,
+cloud computing, kecerdasan buatan, keamanan siber,
+serta pengembangan aplikasi web dan mobile.
+
+</p>
+
+</section>
+
+<section id="company" class="hidden">
+
+<h2 class="title">Unit Perusahaan</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Nusa Software</h3>
+<p> Divisi yang mengembangkan website, sistem ERP, CRM, 
+    dan aplikasi mobile sesuai kebutuhan perusahaan.</p>
+</div>
+
+<div class="card">
+<h3>Nusa AI</h3>
+<p>Divisi yang berfokus pada Artificial Intelligence (AI), Machine Learning, 
+    dan analisis data untuk membantu pengambilan keputusan secara lebih cerdas.</p>
+</div>
+
+<div class="card">
+<h3>Nusa Cloud</h3>
+<p>Divisi yang menyediakan layanan cloud, hosting, server, 
+dan DevOps agar sistem perusahaan berjalan dengan aman dan stabil.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="service" class="hidden">
+
+<h2 class="title">Layanan Kami</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌐 Website Development</h3>
+</div>
+
+<div class="card">
+<h3>📱 Mobile Application</h3>
+</div>
+
+<div class="card">
+<h3>☁️ Cloud Computing</h3>
+</div>
+
+<div class="card">
+<h3>🤖 Artificial Intelligence</h3>
+</div>
+
+<div class="card">
+<h3>🔒 Cyber Security</h3>
+</div>
+
+<div class="card">
+<h3>💼 IT Consulting</h3>
+</div>
+
+</div>
+
+</section>
+
+<section class="counter">
+
+<div class="counter-grid">
+
+<div>
+<h2 id="client">0</h2>
+<p>Client</p>
+</div>
+
+<div>
+<h2 id="project">0</h2>
+<p>Project</p>
+</div>
+
+<div>
+<h2 id="employee">0</h2>
+<p>Karyawan</p>
+</div>
+
+<div>
+<h2 id="experience">0</h2>
+<p>Tahun Pengalaman</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="team" class="hidden">
+
+<h2 class="title">Tim Profesional</h2>
+
+<div class="cards">
+
+<div class="card team">
+<img src="img/WhatsApp Image 2026-07-02 at 14.44.53 (1).jpeg">
+<h3>Rizky_22</h3>
+<p>Chief Executive Officer</p>
+</div>
+
+<div class="card team">
+<img src="img/WhatsApp Image 2026-07-02 at 14.44.53.jpeg">
+<h3>Dede Rizky</h3>
+<p>Chief Technology Officer</p>
+</div>
+
+<div class="card team">
+<img src="img/WhatsApp Image 2026-07-02 at 14.44.54.jpeg">
+<h3>Kyy_22</h3>
+<p>Lead Software Engineer</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="hidden">
+
+<h2 class="title">Hubungi Kami</h2>
+
+<div class="contact-box">
+
+<p><strong>📍 Alamat</strong><br>Jakarta, Indonesia</p>
+
+<p><strong>📧 Email</strong><br>info@nusatech.co.id</p>
+
+<p><strong>📞 Telepon</strong><br>+62 857-1897-0072</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 PT. Nusantara Teknologi Indonesia<br>
+Membangun Masa Depan Digital Indonesia.
+
+</footer>
+
+<script>
+// Counter
+function animate(id,target){
+
+let count=0;
+
+let speed=target/120;
+
+let interval=setInterval(function(){
+
+count+=speed;
+
+if(count>=target){
+count=target;
+clearInterval(interval);
+}
+
+document.getElementById(id).innerHTML=Math.floor(count);
+
+},15);
+
+}
+
+animate("client",250);
+animate("project",480);
+animate("employee",120);
+animate("experience",10);
+
+// Scroll Animation
+const observer=new IntersectionObserver((entries)=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+});
+});
+
+document.querySelectorAll(".hidden").forEach((el)=>{
+observer.observe(el);
+});
+</script>
+
+</body>
+</html>
